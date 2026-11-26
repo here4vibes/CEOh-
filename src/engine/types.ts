@@ -6,6 +6,7 @@ export type MoveType = "capture" | "protect";
 export interface Household {
   att: number; // attention captured (attn-mode seats)
   econ: number; // economic standing (extract-mode seats)
+  econ0: number; // economic standing at the start; what an extract seat has taken is econ0 - econ
   civ: number; // civic capacity (attn/vote-mode seats' "lit" dimension)
   vote: number; // support for the Outsider (vote-mode seats)
 }

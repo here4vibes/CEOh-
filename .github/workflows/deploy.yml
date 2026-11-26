@@ -24,6 +24,9 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      # Story wiring and the no-free-lunch balance guard: either failing blocks the deploy.
+      - run: npm run deck-check
+      - run: npm run harness
       - run: npm run build
         env:
           NODE_ENV: production

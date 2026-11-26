@@ -1,6 +1,8 @@
 import type { MoveLogEntry } from "../engine/types";
 
-const KEY = "ceoh:save:v3";
+// Bump whenever the engine's balance changes: a save is replayed from seed + moves, so an old
+// save would rebuild into a different country under new constants.
+const KEY = "ceoh:save:v4";
 
 export interface SavedGame {
   seed: number;

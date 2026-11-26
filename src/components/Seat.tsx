@@ -371,7 +371,7 @@ export function Seat({ cfg, onSeatComplete, onRestart, completeCta = "Play again
           <div className="desk-full">
             <div className="cons-head">WHAT YOU JUST DID — &quot;{cons.label}&quot;</div>
             <div className="delta-row">
-              <Delta label={cons.scoreLabel} value={`+${cons.capDelta}`} color={cfg.scoreColor} big />
+              <Delta label={cons.scoreLabel} value={`${cons.capDelta >= 0 ? "+" : ""}${cons.capDelta}`} color={cfg.scoreColor} big />
               <Delta label={cons.stat.toUpperCase()} value={`+${cons.statGain}`} color="var(--gold)" big />
               <Delta label="INEQUALITY" value={`${cons.gapDelta >= 0 ? "+" : ""}${cons.gapDelta}`} color="var(--air)" />
               <Delta label="CIVIC" value={`${cons.civDelta >= 0 ? "+" : ""}${cons.civDelta}`} color="var(--ember)" />
